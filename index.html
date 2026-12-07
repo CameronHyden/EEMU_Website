@@ -7,6 +7,7 @@
     <title>EEMU | East End Mashup</title>
 
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -71,12 +72,38 @@
             </div>
 
 
+            <!--
+                Each crawl card has its own carousel.
+                First slide = the route map, then photos.
+                To add a slide, copy a <figure class="slide"> ... </figure> block.
+                To use a real image/map, replace the placeholder div with the commented <img> or <iframe>.
+            -->
             <div class="crawl-grid">
 
                 <article class="crawl-card">
                     <span>001</span>
                     <h3>EEMU I</h3>
                     <p>East London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU I route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/01/photo1.jpg" alt="EEMU I"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>The one that started it all.</small>
                 </article>
 
@@ -84,6 +111,26 @@
                     <span>002</span>
                     <h3>EEMU II</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU II route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/02/photo1.jpg" alt="EEMU II"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -91,6 +138,26 @@
                     <span>003</span>
                     <h3>EEMU III</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU III route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/03/photo1.jpg" alt="EEMU III"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -98,6 +165,26 @@
                     <span>004</span>
                     <h3>EEMU IV</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU IV route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/04/photo1.jpg" alt="EEMU IV"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -105,6 +192,26 @@
                     <span>005</span>
                     <h3>EEMU V</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU V route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/05/photo1.jpg" alt="EEMU V"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -112,6 +219,26 @@
                     <span>006</span>
                     <h3>EEMU VI</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU VI route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/06/photo1.jpg" alt="EEMU VI"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -119,6 +246,26 @@
                     <span>007</span>
                     <h3>EEMU VII</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU VII route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/07/photo1.jpg" alt="EEMU VII"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -126,6 +273,26 @@
                     <span>008</span>
                     <h3>EEMU VIII</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU VIII route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/08/photo1.jpg" alt="EEMU VIII"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -133,6 +300,26 @@
                     <span>009</span>
                     <h3>EEMU IX</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU IX route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/09/photo1.jpg" alt="EEMU IX"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -140,6 +327,26 @@
                     <span>010</span>
                     <h3>EEMU X</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU X route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/10/photo1.jpg" alt="EEMU X"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>Details coming soon.</small>
                 </article>
 
@@ -147,6 +354,26 @@
                     <span>011</span>
                     <h3>EEMU XI</h3>
                     <p>London</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide">
+                                <div class="slide-placeholder">Map</div>
+                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU XI route"></iframe> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/11/photo1.jpg" alt="EEMU XI"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
+
                     <small>The latest chapter.</small>
                 </article>
 
