@@ -186,6 +186,102 @@ nav {
 }
 
 
+/* CAROUSEL (inside each crawl card) */
+
+.carousel {
+    position: relative;
+    margin-top: 25px;
+    border: 1px solid currentColor;
+}
+
+.slides {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;   /* swipe snaps one slide at a time */
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.slides::-webkit-scrollbar {
+    display: none;
+}
+
+.slide {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+}
+
+.slide img,
+.slide iframe,
+.slide-placeholder {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border: 0;
+}
+
+.slide-placeholder {
+    display: grid;
+    place-items: center;
+    background: #d9c9aa;
+    color: #17231b;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+}
+
+/* Arrows: hidden unless script.js is running */
+.carousel-btn {
+    display: none;
+}
+
+.js .carousel-btn {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #f5efe2;
+    color: #17231b;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.carousel-btn.prev { left: 0; }
+.carousel-btn.next { right: 0; }
+
+.carousel-btn:hover {
+    background: #b5362d;
+    color: #fff5e5;
+}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    padding: 0;
+    color: inherit;              /* buttons don't pick up the card colour by default */
+    border: 1px solid currentColor;
+    background: transparent;
+    cursor: pointer;
+}
+
+.dot[aria-current="true"] {
+    background: currentColor;
+}
+
+
 /* QUOTE */
 
 .quote {
