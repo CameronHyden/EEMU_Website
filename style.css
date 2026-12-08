@@ -326,6 +326,13 @@ nav {
 }
 
 
+/* Photos: show the whole picture (portrait or landscape) on a dark backing */
+.slide img {
+    object-fit: contain;
+    background: #17231b;
+}
+
+
 /* CRAWL CARD EXTRAS: theme, map slides, map links, the day */
 
 .crawl-card .theme {
