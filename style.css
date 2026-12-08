@@ -282,6 +282,86 @@ nav {
 }
 
 
+/* CRAWL CARD EXTRAS: theme, map slides, map links, the day */
+
+.crawl-card .theme {
+    margin-top: 20px;
+    font-size: 17px;
+}
+
+/* Map slides show the whole map rather than cropping it */
+.slide-map img {
+    object-fit: contain;
+    background: #d9c9aa;
+}
+
+.slide-map a {
+    display: block;
+}
+
+.slide figcaption {
+    padding: 8px 10px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.map-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.map-link {
+    display: inline-block;
+    padding: 10px 14px;
+    border: 1px solid currentColor;
+    color: inherit;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.map-link:hover {
+    background: #b5362d;
+    border-color: #b5362d;
+    color: #fff5e5;
+}
+
+.stops {
+    margin-top: 18px;
+    border-top: 1px solid currentColor;
+    padding-top: 12px;
+}
+
+.stops summary {
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.stops ol {
+    margin: 12px 0 0 20px;
+}
+
+.stops li {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.stops em {
+    display: block;
+    font-size: 13px;
+    opacity: 0.6;
+}
+
+
 /* QUOTE */
 
 .quote {
