@@ -40,6 +40,19 @@ nav {
     letter-spacing: 4px;
 }
 
+/* Pie & mash icon next to the logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    height: 36px;
+    width: auto;
+    flex-shrink: 0;
+}
+
 .nav-links {
     display: flex;
     gap: 25px;
@@ -114,6 +127,37 @@ nav {
 .placeholder {
     opacity: 0.5;
     font-style: italic;
+}
+
+
+/* MANTRA (in the About section) */
+
+.mantra {
+    max-width: 850px;
+    padding-left: 30px;
+    border-left: 6px solid #b5362d;
+}
+
+.about .mantra p {
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.about .mantra .mantra-lead {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: clamp(30px, 5vw, 52px);
+    line-height: 1.05;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.about .mantra .mantra-amen {
+    font-style: italic;
+    color: #b5362d;
+    margin-top: 25px;
 }
 
 
