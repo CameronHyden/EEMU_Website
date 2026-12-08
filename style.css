@@ -340,16 +340,6 @@ nav {
     font-size: 17px;
 }
 
-/* Map slides show the whole map rather than cropping it */
-.slide-map img {
-    object-fit: contain;
-    background: #d9c9aa;
-}
-
-.slide-map a {
-    display: block;
-}
-
 .slide figcaption {
     padding: 8px 10px;
     font-size: 13px;
