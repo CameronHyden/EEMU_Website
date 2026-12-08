@@ -49,7 +49,7 @@
             </p>
 
             <p>
-                Eleven pub crawls later, EEMU has taken us across London,
+                Twelve pub crawls later, EEMU has taken us across London,
                 discovering historic pubs, questionable establishments
                 and plenty of places we'd probably never have found otherwise.
             </p>
@@ -65,65 +65,77 @@
             <div class="section-heading">
                 <div>
                     <p class="section-label">THE ARCHIVE</p>
-                    <h2>11 Crawls & Counting</h2>
+                    <h2>12 Crawls & Counting</h2>
                 </div>
 
-                <span class="crawl-count">XI</span>
+                <span class="crawl-count">XII</span>
             </div>
 
 
             <!--
-                Each crawl card has its own carousel.
-                First slide = the route map, then photos.
-                To add a slide, copy a <figure class="slide"> ... </figure> block.
-                To use a real image/map, replace the placeholder div with the commented <img> or <iframe>.
+                Each crawl card: title, theme, carousel (map first, then photos),
+                Google Maps link(s), and a fold-out list of the day.
+                To add a photo slide, copy a <figure class="slide"> ... </figure> block.
+                Images live in images/01/, images/02/ ... one folder per crawl.
             -->
             <div class="crawl-grid">
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-1">
                     <span>001</span>
                     <h3>EEMU I</h3>
                     <p>East London</p>
+                    <small>Date to add</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU I]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU I route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/01/map.jpg" target="_blank"><img src="images/01/map.jpg" alt="EEMU I route map"></a> -->
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/01/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/01/photo1.jpg" alt="EEMU I"> -->
+                                <!-- <img src="images/01/photo1.jpg" alt="EEMU I" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/01/photo2.jpg" alt="EEMU I" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
                         <button class="carousel-btn next" aria-label="Next">&#8250;</button>
                     </div>
                     <div class="dots"></div>
-
-                    <small>The one that started it all.</small>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-2">
                     <span>002</span>
                     <h3>EEMU II</h3>
-                    <p>London</p>
+                    <p>Bethnal Green &amp; Whitechapel</p>
+                    <small>February 2022</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU II]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU II route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/02/map.jpg" target="_blank"><img src="images/02/map.jpg" alt="EEMU II route map"></a> -->
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/02/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/02/photo1.jpg" alt="EEMU II"> -->
+                                <!-- <img src="images/02/photo1.jpg" alt="EEMU II" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/02/photo2.jpg" alt="EEMU II" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -131,26 +143,49 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/Sam%27s+Cafe+Bethnal+Green+London/The+Marksman+Hackney+Road+London/Royal+Oak+Columbia+Road+London/Carpenters+Arms+Cheshire+Street+London/G+Kelly+Bethnal+Green+Road+London/Blind+Beggar+Whitechapel+Road+London/Brown+Bear+Leman+Street+London/The+Artful+Dodger+Royal+Mint+Street+London/" target="_blank" rel="noopener">Open route in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Train 9.17 / 9.22 to King's Cross</li>
+                            <li>Breakfast: Sam's Cafe, Bethnal Green</li>
+                            <li>The Marksman</li>
+                            <li>Royal Oak</li>
+                            <li>Carpenters Arms</li>
+                            <li>Pie, mash &amp; liquor: G Kelly</li>
+                            <li>Blind Beggar</li>
+                            <li>Brown Bear</li>
+                            <li>The Artful Dodger</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-3">
                     <span>003</span>
                     <h3>EEMU III</h3>
-                    <p>London</p>
+                    <p>Hoxton &amp; Shoreditch</p>
+                    <small>July 2022</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU III]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU III route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <a href="images/03/map.jpg" target="_blank"><img src="images/03/map.jpg" alt="EEMU III route map: the route" loading="lazy"></a>
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/03/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/03/photo1.jpg" alt="EEMU III"> -->
+                                <!-- <img src="images/03/photo1.jpg" alt="EEMU III" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/03/photo2.jpg" alt="EEMU III" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -158,26 +193,50 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/Hoxton+Station+London/Howl+at+the+Moon+Hoxton+Street+London/F+Cooke+Hoxton+Street+London/George+and+Vulture+Pitfield+Street+London/Prince+Arthur+Brunswick+Place+London/Gigi%27s+Hoxton+London/Spread+Eagle+Shoreditch+London/Barley+Mow+Curtain+Road+London/Bricklayers+Arms+Charlotte+Road+London/" target="_blank" rel="noopener">Open route in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Train to Finsbury Park, Highbury &amp; Islington, then Hoxton</li>
+                            <li>11.30 Howl at the Moon</li>
+                            <li>13.00 F Cooke: pie, mash &amp; liquor</li>
+                            <li>George &amp; Vulture</li>
+                            <li>Prince Arthur</li>
+                            <li>Gigi's <em>the East End's finest oysters</em></li>
+                            <li>Spread Eagle</li>
+                            <li>Barley Mow</li>
+                            <li>Bricklayers Arms</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-4">
                     <span>004</span>
                     <h3>EEMU IV</h3>
-                    <p>London</p>
+                    <p>Westminster</p>
+                    <small>February 2023</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU IV]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU IV route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/04/map.jpg" target="_blank"><img src="images/04/map.jpg" alt="EEMU IV route map"></a> -->
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/04/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/04/photo1.jpg" alt="EEMU IV"> -->
+                                <!-- <img src="images/04/photo1.jpg" alt="EEMU IV" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/04/photo2.jpg" alt="EEMU IV" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -185,26 +244,41 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Train 9.47 Welwyn North / 9.52 WGC to Finsbury Park</li>
+                            <li>Victoria line to Westminster</li>
+                            <li>Breakfast: Regency Cafe</li>
+                            <li>Then pubs (names to add)</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-5">
                     <span>005</span>
                     <h3>EEMU V</h3>
-                    <p>London</p>
+                    <p>Covent Garden</p>
+                    <small>September 2023</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU V]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU V route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/05/map.jpg" target="_blank"><img src="images/05/map.jpg" alt="EEMU V route map"></a> -->
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/05/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/05/photo1.jpg" alt="EEMU V"> -->
+                                <!-- <img src="images/05/photo1.jpg" alt="EEMU V" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/05/photo2.jpg" alt="EEMU V" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -212,26 +286,45 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/The+Salisbury+St+Martin%27s+Lane+London/Lamb+and+Flag+Rose+Street+London/" target="_blank" rel="noopener">Open first two stops in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Piccadilly line to Leicester Square</li>
+                            <li>11.00 The Salisbury, St Martin's Lane <em>built 1899, art nouveau; Liz Taylor and Richard Burton got engaged here</em></li>
+                            <li>Lamb and Flag <em>built 1638, once known for bare-knuckle fighting</em></li>
+                            <li>Then pubs dating back as early as 1430 (names to add)</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-6">
                     <span>006</span>
                     <h3>EEMU VI</h3>
-                    <p>London</p>
+                    <p>Islington</p>
+                    <small>Date to add</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU VI]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU VI route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/06/map.jpg" target="_blank"><img src="images/06/map.jpg" alt="EEMU VI route map"></a> -->
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/06/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/06/photo1.jpg" alt="EEMU VI"> -->
+                                <!-- <img src="images/06/photo1.jpg" alt="EEMU VI" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/06/photo2.jpg" alt="EEMU VI" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -239,26 +332,58 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/Hope+and+Anchor+Upper+Street+London/Kings+Head+Upper+Street+London/Old+Queens+Head+Essex+Road+London/The+Bull+Upper+Street+London/Pig+and+Butcher+Liverpool+Road+London/Camden+Head+Camden+Walk+London/Steam+Passage+Upper+Street+London/Earl+of+Essex+Danbury+Street+London/Narrowboat+St+Peter%27s+Street+London/The+York+Islington+High+Street+London/" target="_blank" rel="noopener">Open Islington route in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Breakfast at Chez Cameron</li>
+                            <li>12.00 Anchor &amp; Hope</li>
+                            <li>Uber to Islington</li>
+                            <li>Hope &amp; Anchor, Upper Street</li>
+                            <li>Kings Head, Upper Street</li>
+                            <li>The Old Queens Head, Essex Road</li>
+                            <li>The Bull, Upper Street</li>
+                            <li>The Pig and Butcher, Liverpool Road</li>
+                            <li>Camden Head, Camden Walk</li>
+                            <li>The Steam Passage, Upper Street</li>
+                            <li>The Earl of Essex, Danbury Street</li>
+                            <li>Narrowboat, St Peter's Street</li>
+                            <li>The York, Islington High Street</li>
+                            <li>Pool Hall, King's Cross</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-7">
                     <span>007</span>
                     <h3>EEMU VII</h3>
-                    <p>London</p>
+                    <p>Wapping &amp; Rotherhithe</p>
+                    <small>Date to add</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU VII]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU VII route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <a href="images/07/map-north.jpg" target="_blank"><img src="images/07/map-north.jpg" alt="EEMU VII route map: north of the river" loading="lazy"></a>
+                                <figcaption>North of the river</figcaption>
                             </figure>
+                            <figure class="slide slide-map">
+                                <a href="images/07/map-south.jpg" target="_blank"><img src="images/07/map-south.jpg" alt="EEMU VII route map: south of the river" loading="lazy"></a>
+                                <figcaption>South of the river</figcaption>
+                            </figure>
+                            <!-- PHOTOS: put files in images/07/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/07/photo1.jpg" alt="EEMU VII"> -->
+                                <!-- <img src="images/07/photo1.jpg" alt="EEMU VII" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/07/photo2.jpg" alt="EEMU VII" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -266,26 +391,51 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/Town+of+Ramsgate+Wapping+London/Turner%27s+Old+Star+Wapping+London/Captain+Kidd+Wapping+High+Street+London/Dockers+Inn+Wapping+London/Prospect+of+Whitby+Wapping+London/" target="_blank" rel="noopener">North of the river &#8599;</a>
+                        <a class="map-link" href="https://www.google.com/maps/dir/Anchor+Tap+Horselydown+Lane+London/The+Old+Justice+Bermondsey+London/The+Angel+Bermondsey+Wall+East+London/The+Ship+Rotherhithe+London/The+Mayflower+Rotherhithe+London/" target="_blank" rel="noopener">South of the river &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>North: Town of Ramsgate</li>
+                            <li>Turner's Old Star</li>
+                            <li>The Captain Kidd</li>
+                            <li>Dockers Inn</li>
+                            <li>Prospect of Whitby</li>
+                            <li>South: Anchor Tap</li>
+                            <li>The Old Justice</li>
+                            <li>The Angel</li>
+                            <li>The Ship</li>
+                            <li>The Mayflower</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-8">
                     <span>008</span>
                     <h3>EEMU VIII</h3>
-                    <p>London</p>
+                    <p>Shoreditch &amp; Spitalfields</p>
+                    <small>Date to add</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU VIII]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU VIII route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <a href="images/08/map.jpg" target="_blank"><img src="images/08/map.jpg" alt="EEMU VIII route map: the route" loading="lazy"></a>
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/08/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/08/photo1.jpg" alt="EEMU VIII"> -->
+                                <!-- <img src="images/08/photo1.jpg" alt="EEMU VIII" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/08/photo2.jpg" alt="EEMU VIII" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -293,26 +443,49 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/Owl+and+Pussycat+Shoreditch+London/Well+and+Bucket+Bethnal+Green+Road+London/Carpenters+Arms+Cheshire+Street+London/Golden+Heart+Commercial+Street+London/Ten+Bells+Commercial+Street+London/Pride+of+Spitalfields+Heneage+Street+London/Duke+of+Wellington+Toynbee+Street+London/The+Culpeper+Commercial+Street+London/The+Bell+Middlesex+Street+London/" target="_blank" rel="noopener">Open route in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Owl &amp; Pussycat</li>
+                            <li>Well &amp; Bucket</li>
+                            <li>The Carpenters Arms</li>
+                            <li>The Golden Heart</li>
+                            <li>The Ten Bells</li>
+                            <li>The Pride of Spitalfields</li>
+                            <li>Duke of Wellington</li>
+                            <li>The Culpeper</li>
+                            <li>The Bell</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-9">
                     <span>009</span>
                     <h3>EEMU IX</h3>
-                    <p>London</p>
+                    <p>Holborn &amp; Clerkenwell</p>
+                    <small>December 2025</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU IX]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU IX route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <a href="images/09/map.jpg" target="_blank"><img src="images/09/map.jpg" alt="EEMU IX route map: the route" loading="lazy"></a>
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/09/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/09/photo1.jpg" alt="EEMU IX"> -->
+                                <!-- <img src="images/09/photo1.jpg" alt="EEMU IX" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/09/photo2.jpg" alt="EEMU IX" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -320,26 +493,53 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/Ye+Olde+Mitre+Ely+Court+London/Fox+and+Anchor+Charterhouse+Street+London/The+Holy+Tavern+Farringdon+London/Slaughtered+Lamb+Great+Sutton+Street+London/Hat+and+Tun+Hatton+Wall+London/Gunmakers+Arms+Clerkenwell+London/Betsey+Trotwood+Farringdon+Road+London/Three+Kings+Clerkenwell+Close+London/Exmouth+Arms+Exmouth+Market+London/Shakespeare%27s+Head+Arlington+Way+London/" target="_blank" rel="noopener">Open route in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Train 9.12 Knebworth / 9.16 Welwyn North / 9.21 WGC to King's Cross</li>
+                            <li>11.00 Ye Olde Mitre, Holborn</li>
+                            <li>Fox and Anchor, Barbican</li>
+                            <li>The Holy Tavern, Farringdon</li>
+                            <li>13.00 Tube to Bethnal Green for G Kelly: pie, mash &amp; liquor</li>
+                            <li>15.00 The Slaughtered Lamb, Golden Lane</li>
+                            <li>Hat &amp; Tun</li>
+                            <li>Gunmakers Arms</li>
+                            <li>Betsey Trotwood</li>
+                            <li>Three Kings</li>
+                            <li>Exmouth Arms, Exmouth Market</li>
+                            <li>Shakespeare's Head, Pentonville</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card">
+                <article class="crawl-card" id="eemu-10">
                     <span>010</span>
                     <h3>EEMU X</h3>
-                    <p>London</p>
+                    <p>Fitzrovia</p>
+                    <small>April 2026</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU X]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU X route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/10/map.jpg" target="_blank"><img src="images/10/map.jpg" alt="EEMU X route map"></a> -->
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/10/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/10/photo1.jpg" alt="EEMU X"> -->
+                                <!-- <img src="images/10/photo1.jpg" alt="EEMU X" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/10/photo2.jpg" alt="EEMU X" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -347,26 +547,40 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>Details coming soon.</small>
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>Train 9.12 Knebworth / 9.16 Welwyn North / 9.22 WGC</li>
+                            <li>10.15 Breakfast: Little Portland Cafe, 15 Little Portland St</li>
+                            <li>The Duchess, Duke Street</li>
+                            <li>More stops to add</li>
+                        </ol>
+                    </details>
                 </article>
 
-                <article class="crawl-card featured">
+                <article class="crawl-card" id="eemu-11">
                     <span>011</span>
                     <h3>EEMU XI</h3>
-                    <p>London</p>
+                    <p>Belgravia &amp; Chelsea</p>
+                    <small>Date to add</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU XI]</p>
 
                     <div class="carousel">
                         <div class="slides">
-                            <figure class="slide">
-                                <div class="slide-placeholder">Map</div>
-                                <!-- <iframe src="MY_MAPS_EMBED_URL" loading="lazy" title="EEMU XI route"></iframe> -->
+                            <figure class="slide slide-map">
+                                <a href="images/11/map.jpg" target="_blank"><img src="images/11/map.jpg" alt="EEMU XI route map: the route" loading="lazy"></a>
+                                <figcaption>The route</figcaption>
                             </figure>
+                            <!-- PHOTOS: put files in images/11/ and swap each placeholder for an <img> line -->
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 1</div>
-                                <!-- <img src="images/11/photo1.jpg" alt="EEMU XI"> -->
+                                <!-- <img src="images/11/photo1.jpg" alt="EEMU XI" loading="lazy"> -->
                             </figure>
                             <figure class="slide">
                                 <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/11/photo2.jpg" alt="EEMU XI" loading="lazy"> -->
                             </figure>
                         </div>
                         <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
@@ -374,7 +588,55 @@
                     </div>
                     <div class="dots"></div>
 
-                    <small>The latest chapter.</small>
+                    <div class="map-links">
+                        <a class="map-link" href="https://www.google.com/maps/dir/The+Grenadier+Wilton+Row+London/Nags+Head+Kinnerton+Street+London/Alfred+Tennyson+Motcomb+Street+London/Star+Tavern+Belgravia+London/Horse+and+Groom+Groom+Place+London/Duke+of+Wellington+Eaton+Terrace+London/Fox+and+Hounds+Passmore+Street+London/Chelsea+Potter+Kings+Road+London/" target="_blank" rel="noopener">Open route in Google Maps &#8599;</a>
+                    </div>
+
+                    <details class="stops">
+                        <summary>The day</summary>
+                        <ol>
+                            <li>12.00 The Grenadier, 18 Wilton Row <em>nearest tube: Hyde Park Corner or Knightsbridge</em></li>
+                            <li>The Nags Head</li>
+                            <li>The Alfred Tennyson</li>
+                            <li>The Star Tavern</li>
+                            <li>Horse &amp; Groom</li>
+                            <li>Duke of Wellington</li>
+                            <li>The Fox &amp; Hounds</li>
+                            <li>Chelsea Potter</li>
+                        </ol>
+                    </details>
+                </article>
+
+                <article class="crawl-card featured" id="eemu-12">
+                    <span>012</span>
+                    <h3>EEMU XII</h3>
+                    <p>London</p>
+                    <small>Date to add</small>
+
+                    <!-- THEME: replace the placeholder text -->
+                    <p class="theme placeholder">[Theme for EEMU XII]</p>
+
+                    <div class="carousel">
+                        <div class="slides">
+                            <figure class="slide slide-map">
+                                <div class="slide-placeholder">Map to add</div>
+                                <!-- <a href="images/12/map.jpg" target="_blank"><img src="images/12/map.jpg" alt="EEMU XII route map"></a> -->
+                                <figcaption>The route</figcaption>
+                            </figure>
+                            <!-- PHOTOS: put files in images/12/ and swap each placeholder for an <img> line -->
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 1</div>
+                                <!-- <img src="images/12/photo1.jpg" alt="EEMU XII" loading="lazy"> -->
+                            </figure>
+                            <figure class="slide">
+                                <div class="slide-placeholder">Photo 2</div>
+                                <!-- <img src="images/12/photo2.jpg" alt="EEMU XII" loading="lazy"> -->
+                            </figure>
+                        </div>
+                        <button class="carousel-btn prev" aria-label="Previous">&#8249;</button>
+                        <button class="carousel-btn next" aria-label="Next">&#8250;</button>
+                    </div>
+                    <div class="dots"></div>
                 </article>
 
             </div>
